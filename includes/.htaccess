@@ -1,0 +1,2 @@
+# Deny direct HTTP access to internal PHP include partials
+Require all denied

@@ -1,0 +1,14 @@
+# Environment & secrets
+config/.env
+.env
+
+# Logs & runtime files
+storage/logs/*.log
+!storage/logs/.gitkeep
+
+# Composer dependencies
+vendor/
+
+# Uploaded product / skin assets
+assets/uploads/*
+!assets/uploads/.gitkeep

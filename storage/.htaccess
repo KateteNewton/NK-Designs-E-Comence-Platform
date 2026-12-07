@@ -1,0 +1,2 @@
+# Deny direct HTTP access to logs and internal storage
+Require all denied
